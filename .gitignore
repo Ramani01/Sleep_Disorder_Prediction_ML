@@ -1,0 +1,8 @@
+venv/
+.venv/
+*.egg-info/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+logs/
+catboost_info/
